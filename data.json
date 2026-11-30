@@ -30,9 +30,9 @@
       "법령명한글": "화장품법",
       "법령구분명": "법률",
       "소관부처명": "식품의약품안전처",
-      "공포일자": "20261020",
-      "시행일자": "20261020",
-      "법령상세링크": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=291337&type=HTML&mobileYn=&efYd=20261020"
+      "공포일자": "20260526",
+      "시행일자": "20261127",
+      "법령상세링크": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=286275&type=HTML&mobileYn=&efYd=20261127"
     },
     {
       "법령명한글": "화장품법 시행령",
@@ -46,9 +46,9 @@
       "법령명한글": "화장품법 시행규칙",
       "법령구분명": "총리령",
       "소관부처명": "식품의약품안전처",
-      "공포일자": "20260331",
-      "시행일자": "20260402",
-      "법령상세링크": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=285249&type=HTML&mobileYn=&efYd=20260402"
+      "공포일자": "20261126",
+      "시행일자": "20261127",
+      "법령상세링크": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=292311&type=HTML&mobileYn=&efYd=20261127"
     }
   ],
   "위생용품": [
@@ -111,6 +111,6 @@
       "법령상세링크": "https://www.law.go.kr/DRF/lawService.do?OC=sapphire_5&target=law&MST=282659&type=HTML&mobileYn=&efYd=20260102"
     }
   ],
-  "updated": "2026-11-23 14:55 KST",
+  "updated": "2026-11-30 15:24 KST",
   "total": 13
 }
